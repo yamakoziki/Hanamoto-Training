@@ -1913,7 +1913,7 @@ function nextQuestion() {
 async function generateEvaluation() {
 
   // ── スコア計算 ──────────────────────────────────────────
-  const scores = computeScores(state.answers);
+  let scores = computeScores(state.answers);
   renderScoreCard(scores);
 
   // ── 評価コメント ────────────────────────────────────────
