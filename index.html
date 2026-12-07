@@ -1761,7 +1761,7 @@ async function getHint() {
   try {
     let hint;
 
-    if (CONFIG.WORKER_URL.includes('https://script.google.com/macros/s/AKfycbxdDe1Jhdj-RwMglJWAcxLO9KB_7NEIJgfMoZbcyK9RsJMkltpVUpOez6JL5gUXxfo2bQ/exec')) {
+    if (CONFIG.WORKER_URL.includes('YOUR-SUBDOMAIN')) {
       // デモモード
       await new Promise(r => setTimeout(r, 1000));
       hint = `${state.user.name}さんの回答を読みました。\n\n「${answer.slice(0, 30)}…」という判断には重要な視点が含まれています。\n\nここで少し立場を変えて考えてみましょう。もしあなたが${answer.includes('安全') ? '発注者' : '現場作業員'}の立場だったとしたら、この判断をどのように受け止めるでしょうか？また、花本グループ誠心の「${q.keywords[0]}」という観点から、この状況で本来何が求められているのでしょうか？`;

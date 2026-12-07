@@ -1,6 +1,6 @@
 #!/bin/bash
 # デプロイ前チェックスクリプト
-# 使い方: bash scripts/deploy-check.sh
+# 使い方: bash deploy-check.sh
 
 echo "=============================="
 echo " 誠心トレーニング デプロイチェック"
